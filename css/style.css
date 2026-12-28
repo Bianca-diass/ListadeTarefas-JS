@@ -1,0 +1,172 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #0f766e;
+    font-size: 38px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* Área de adicionar tarefas */
+
+header {
+    display: flex;
+    gap: 12px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    height: 50px;
+    padding: 0 15px;
+    font-size: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #0f766e;
+}
+
+/* Botão adicionar */
+
+button {
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button.add {
+    background: #0f766e;
+    color: white;
+    padding: 0 25px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button.add:hover {
+    background: #115e59;
+}
+
+/* Lista de tarefas */
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-2px);
+}
+
+/* Ícone da tarefa */
+
+.item-icone {
+    font-size: 23px;
+    color: #0f766e;
+    cursor: pointer;
+}
+
+/* Nome da tarefa */
+
+.item-nome {
+    flex: 1;
+    font-size: 16px;
+    font-weight: bold;
+    color: #334155;
+    overflow-wrap: anywhere;
+}
+
+/* Tarefa concluída */
+
+.item.concluida .item-nome {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.item.concluida .item-icone {
+    color: #16a34a;
+}
+
+/* Botão excluir */
+
+.item-botao button {
+    background: #ef4444;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 7px;
+}
+
+.item-botao button:hover {
+    background: #dc2626;
+}
+
+/* Responsividade */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 30px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    button.add {
+        height: 45px;
+    }
+
+    .item {
+        gap: 10px;
+        padding: 13px;
+    }
+
+}
